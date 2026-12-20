@@ -1,3 +1,5 @@
+from pathlib import Path
+
 import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
@@ -40,6 +42,10 @@ end_locs = pd.DataFrame(
 )
 events["end_x"] = end_locs["end_x"]
 events["end_y"] = end_locs["end_y"]
+
+# Save all generated chart exports inside the repository's visualisations folder.
+OUTPUT_DIR = Path(__file__).resolve().parent.parent / "visualisations"
+OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
 # Styling palette (dark charcoal editorial aesthetic for your PDF)
 BG_COLOR = "#0e1117"
@@ -173,7 +179,7 @@ ax.set_title(
     pad=10,
 )
 plt.savefig(
-    "1_pass_network_spain.png",
+    OUTPUT_DIR / "1_pass_network_spain.png",
     dpi=300,
     bbox_inches="tight",
     facecolor=BG_COLOR,
@@ -376,7 +382,7 @@ ax.set_title(
     pad=10,
 )
 plt.savefig(
-    "2_xt_heatmap_spain.png", dpi=300, bbox_inches="tight", facecolor=BG_COLOR
+    OUTPUT_DIR / "2_xt_heatmap_spain.png", dpi=300, bbox_inches="tight", facecolor=BG_COLOR
 )
 plt.close()
 
@@ -503,7 +509,7 @@ fig.suptitle(
     y=0.98,
 )
 plt.savefig(
-    "3_shotmap_xg_timeline.png", dpi=300, bbox_inches="tight", facecolor=BG_COLOR
+    OUTPUT_DIR / "3_shotmap_xg_timeline.png", dpi=300, bbox_inches="tight", facecolor=BG_COLOR
 )
 plt.close()
 
@@ -560,7 +566,7 @@ fig.suptitle(
     y=0.98,
 )
 plt.savefig(
-    "4_defensive_actions_pressing.png",
+    OUTPUT_DIR / "4_defensive_actions_pressing.png",
     dpi=300,
     bbox_inches="tight",
     facecolor=BG_COLOR,
@@ -673,7 +679,7 @@ ax.set_title(
     pad=10,
 )
 plt.savefig(
-    "5_pass_network_england.png",
+    OUTPUT_DIR / "5_pass_network_england.png",
     dpi=300,
     bbox_inches="tight",
     facecolor=BG_COLOR,
@@ -754,7 +760,7 @@ ax.set_title(
     pad=10,
 )
 plt.savefig(
-    "6_xt_heatmap_england.png",
+    OUTPUT_DIR / "6_xt_heatmap_england.png",
     dpi=300,
     bbox_inches="tight",
     facecolor=BG_COLOR,
