@@ -761,4 +761,4 @@ plt.savefig(
 )
 plt.close()
 
-print("All 4 charts generated successfully!")
+print("All 6 charts generated successfully!")
