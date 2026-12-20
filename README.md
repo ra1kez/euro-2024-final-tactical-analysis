@@ -4,7 +4,7 @@ Independent, event-data-based analysis of the UEFA Euro 2024 Final: **Spain 2–
 
 The project explores chance quality, match momentum, passing relationships, attacking progression and defensive-action locations using StatsBomb event data and Python. It is being developed as a portfolio project relevant to performance analysis.
 
-> **Project status:** the visualisations and analysis script are available. The five-page tactical report is still in progress and will be added to `report/` when complete. No report PDF is published yet.
+> **Project status:** the analysis script and documentation are committed. The six supplied chart exports are WebP files (not JPGs) and their repository upload is still pending, so the relative image embeds below will render once those assets are added. The five-page tactical report is still in progress; no report PDF or placeholder has been published.
 
 ## Match at a glance
 
@@ -39,6 +39,8 @@ The values below are read from the generated charts and are descriptive outputs 
 The xG totals are sums of the StatsBomb `shot_statsbomb_xg` event field. The xT totals are sums of positive pass-level differences from the fixed grid described below. They are different metrics and should not be compared as if they were on the same scale.
 
 ## Visualisations
+
+The following are the six supplied chart exports and their intended repository filenames. The source uploads are WebP rather than JPG; the image assets themselves are not yet present in the repository, so these embeds are pending the binary-file upload.
 
 ### 1. Spain — passing network
 
