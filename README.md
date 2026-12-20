@@ -4,7 +4,7 @@ Independent, event-data-based analysis of the UEFA Euro 2024 Final: **Spain 2–
 
 The project explores chance quality, match momentum, passing relationships, attacking progression and defensive-action locations using StatsBomb event data and Python. It is being developed as a portfolio project relevant to performance analysis.
 
-> **Project status:** the six visualisations, analysis script and documentation are committed. The chart exports are PNG files. The five-page tactical report is still in progress; no report PDF or placeholder has been published.
+> **Project status:** the six visualisations, reproducible analysis script and project documentation are available. The accompanying tactical report is maintained separately as a PDF in `report/`.
 
 ## Match at a glance
 
@@ -141,7 +141,7 @@ pip install -r requirements.txt
 python scripts/generate_charts.py
 ```
 
-The script retrieves match and event data at runtime through `statsbombpy`. An internet connection is required. No local raw-data files are required by the current script. The generated chart files are written to the current working directory using the PNG filenames specified in the source.
+The script retrieves match and event data at runtime through `statsbombpy`. An internet connection is required. No local raw-data files are required by the current script. The script creates the `visualisations/` directory if it does not already exist and saves all six PNG charts there, replacing files with the same names on subsequent runs.
 
 ## Repository structure
 
@@ -164,7 +164,7 @@ The script retrieves match and event data at runtime through `statsbombpy`. An i
     └── README.md
 ```
 
-A notebook is not included because the supplied project currently consists of a standalone Python script; no notebook has been fabricated. The `report/` directory and PDF link will be added with the final report.
+A notebook is not included because the supplied project currently consists of a standalone Python script; no notebook has been fabricated. The final report PDF is stored at [`report/UEFA_Euro_2024_Final_Tactical_Analysis.pdf`](report/UEFA_Euro_2024_Final_Tactical_Analysis.pdf).
 
 ## Data source and acknowledgements
 
@@ -182,4 +182,6 @@ This independent portfolio project is being developed in the context of preparat
 
 ## Tactical report
 
-The final five-page tactical PDF is currently being redesigned and is **not yet available**. It will be added here when finished.
+The accompanying tactical report is available here:
+
+[**Download the UEFA Euro 2024 Final Tactical & Performance Analysis (PDF)**](report/UEFA_Euro_2024_Final_Tactical_Analysis.pdf)
