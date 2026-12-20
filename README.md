@@ -164,7 +164,7 @@ The script retrieves match and event data at runtime through `statsbombpy`. An i
     └── README.md
 ```
 
-A notebook is not included because the supplied project currently consists of a standalone Python script; no notebook has been fabricated. The final report PDF is stored at [`report/UEFA_Euro_2024_Final_Tactical_Analysis.pdf`](report/UEFA_Euro_2024_Final_Tactical_Analysis.pdf).
+A notebook is not included because the supplied project currently consists of a standalone Python script; no notebook has been fabricated. The final report PDF is stored at [`report/Euro_2024_Final_Tactical_Analysis.pdf`](report/Euro_2024_Final_Tactical_Analysis.pdf).
 
 ## Data source and acknowledgements
 
@@ -184,4 +184,4 @@ This independent portfolio project is being developed in the context of preparat
 
 The accompanying tactical report is available here:
 
-[**Download the UEFA Euro 2024 Final Tactical & Performance Analysis (PDF)**](report/UEFA_Euro_2024_Final_Tactical_Analysis.pdf)
+[**Download the UEFA Euro 2024 Final Tactical & Performance Analysis (PDF)**](report/Euro_2024_Final_Tactical_Analysis.pdf)
