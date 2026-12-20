@@ -4,7 +4,7 @@ Independent, event-data-based analysis of the UEFA Euro 2024 Final: **Spain 2–
 
 The project explores chance quality, match momentum, passing relationships, attacking progression and defensive-action locations using StatsBomb event data and Python. It is being developed as a portfolio project relevant to performance analysis.
 
-> **Project status:** the analysis script and documentation are committed. The six supplied chart exports are WebP files (not JPGs) and their repository upload is still pending, so the relative image embeds below will render once those assets are added. The five-page tactical report is still in progress; no report PDF or placeholder has been published.
+> **Project status:** the six visualisations, analysis script and documentation are committed. The chart exports are PNG files. The five-page tactical report is still in progress; no report PDF or placeholder has been published.
 
 ## Match at a glance
 
@@ -40,41 +40,41 @@ The xG totals are sums of the StatsBomb `shot_statsbomb_xg` event field. The xT 
 
 ## Visualisations
 
-The following are the six supplied chart exports and their intended repository filenames. The source uploads are WebP rather than JPG; the image assets themselves are not yet present in the repository, so these embeds are pending the binary-file upload.
+All six PNG visualisations have been uploaded to `visualisations/` and are embedded below.
 
 ### 1. Spain — passing network
 
-![Spain passing network](visualisations/1_pass_network_spain.webp)
+![Spain passing network](visualisations/1_pass_network_spain.png)
 
 Completed passes before Spain's first recorded substitution are grouped by player pair. Nodes are positioned at each player's average pass origin; node size represents pass volume and link width represents the number of passes between the pair (links shown only at three or more passes).
 
 ### 2. Spain — pass xT creation zones
 
-![Spain xT heatmap](visualisations/2_xt_heatmap_spain.webp)
+![Spain xT heatmap](visualisations/2_xt_heatmap_spain.png)
 
 Positive pass xT is accumulated into the grid cell where each completed pass began. Brighter cells therefore identify origins of passes with positive grid-value progression, not shot locations or total possession.
 
 ### 3. Match — shot map and cumulative xG
 
-![Shot map and xG timeline](visualisations/3_shotmap_xg_timeline.webp)
+![Shot map and xG timeline](visualisations/3_shotmap_xg_timeline.png)
 
 Shot marker size is scaled from the StatsBomb shot xG field; goals are highlighted with stars. The adjacent step plot accumulates shot xG over match minutes.
 
 ### 4. Defensive actions and pressing locations
 
-![Defensive actions and pressing locations](visualisations/4_defensive_actions_pressing.webp)
+![Defensive actions and pressing locations](visualisations/4_defensive_actions_pressing.png)
 
 The plotted event set includes StatsBomb events typed as Pressure, Interception, Ball Recovery and Duel. The density contours are spatial KDE visualisations of those event locations. This is a location map, not a calibrated measure of pressing intensity or success.
 
 ### 5. England — passing network
 
-![England passing network](visualisations/5_pass_network_england.webp)
+![England passing network](visualisations/5_pass_network_england.png)
 
 The same passing-network construction is applied to England before its first recorded substitution.
 
 ### 6. England — pass xT creation zones
 
-![England xT heatmap](visualisations/6_xt_heatmap_england.webp)
+![England xT heatmap](visualisations/6_xt_heatmap_england.png)
 
 Positive pass xT is accumulated by pass-origin grid cell using the same grid as Spain.
 
@@ -154,12 +154,12 @@ The script retrieves match and event data at runtime through `statsbombpy`. An i
 ├── scripts/
 │   └── generate_charts.py
 ├── visualisations/
-│   ├── 1_pass_network_spain.webp
-│   ├── 2_xt_heatmap_spain.webp
-│   ├── 3_shotmap_xg_timeline.webp
-│   ├── 4_defensive_actions_pressing.webp
-│   ├── 5_pass_network_england.webp
-│   └── 6_xt_heatmap_england.webp
+│   ├── 1_pass_network_spain.png
+│   ├── 2_xt_heatmap_spain.png
+│   ├── 3_shotmap_xg_timeline.png
+│   ├── 4_defensive_actions_pressing.png
+│   ├── 5_pass_network_england.png
+│   └── 6_xt_heatmap_england.png
 └── data/
     └── README.md
 ```
